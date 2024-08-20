@@ -1,6 +1,7 @@
 # Tactical RPG Codebase Wiki
 
 Welcome to the `godot-tactical-rpg` wiki!
+
 This guide will help you understand the structure and key components of the codebase.
 
 ## Project Overview
