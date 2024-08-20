@@ -18,6 +18,7 @@ This project is a tactical RPG framework built for Godot using GDScript.
 - Gamepad/Controller support
 - Single-player gameplay
 - Toggleable debugger features
+
   ![358905181-8098806a-92f6-4ee4-9450-b598093df7d7](https://github.com/user-attachments/assets/ad9755b5-c375-4ad8-a851-efcfc617b272)
 
 ### Coding Standards
@@ -26,6 +27,7 @@ This project tries its best to adhere to the below rules:
 - Follow the [GDScript Style Guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html)
 - Use static typing for better performance and code clarity
 - Implement thorough in-editor documentation using GDScript comment standards
+
   ![358904864-47ee9852-2408-4879-8975-220fb266120a](https://github.com/user-attachments/assets/6aeb02c7-e062-496f-81f5-b13b682d2d92)
 
 ## Project Structure
