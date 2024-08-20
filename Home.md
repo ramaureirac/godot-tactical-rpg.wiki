@@ -6,3 +6,5 @@
 [1. Getting Started](https://github.com/ramaureirac/godot-tactical-rpg/wiki/1.-Getting-Started)
 
 [2. Build upon the framework](https://github.com/ramaureirac/godot-tactical-rpg/wiki/2.-Build-upon-the-framework)
+
+[3. Import your map](https://github.com/ramaureirac/godot-tactical-rpg/wiki/3.-Import-your-map)
