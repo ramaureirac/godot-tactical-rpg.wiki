@@ -24,7 +24,7 @@ This project is a tactical RPG framework built for Godot using GDScript.
 This project tries its best to adhere to the below rules:
 - Follow the [GDScript Style Guide](https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html)
 - Use static typing for better performance and code clarity
-- Implement thorough in-editor documentation using GDScript comment standards
+- Implement thorough in-editor documentation using GDScript Comment Doc standards
 
   ![358904864-47ee9852-2408-4879-8975-220fb266120a](https://github.com/user-attachments/assets/6aeb02c7-e062-496f-81f5-b13b682d2d92)
 
